@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Remoljito POS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <img src="logo.png" alt="El Remoljito" class="logo">
+
+        <h1>EL REMOLJITO</h1>
+
+    </header>
+
+    <div class="container">
+
+        <div class="mesas" id="mesas"></div>
+
+        <div class="panel">
+
+            <h2 id="mesaActual">Seleccione una mesa</h2>
+
+            <h3>🍗 Botanear</h3>
+            <div id="botanas"></div>
+
+            <h3>🥤 Sin Alcohol</h3>
+            <div id="sinAlcohol"></div>
+
+            <h3>🍺 Bebidas</h3>
+            <div id="bebidas"></div>
+
+            <h3>🚬 Extras</h3>
+            <div id="extras"></div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+
+                <tbody id="detalle"></tbody>
+
+            </table>
+
+            <h2 class="total">
+                Total: $<span id="total">0</span>
+            </h2>
+
+            <button class="cobrar" onclick="cobrarMesa()">
+                💰 Cobrar Mesa
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
